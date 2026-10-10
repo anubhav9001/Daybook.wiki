@@ -1,0 +1,35 @@
+### Daybook Wiki
+
+[Home](Home)
+
+**Start here**
+- [Getting Started](Getting-Started)
+- [Keyboard Shortcuts](Keyboard-Shortcuts)
+- [Troubleshooting](Troubleshooting)
+
+**Mail**
+- [Connect & Switch Accounts](Connect-and-Switch-Accounts)
+- [Inbox, Done, Snooze](Inbox-Done-and-Snooze)
+- [Waiting on Others](Waiting-on-Others)
+- [Search](Search)
+- [Suggested Replies](Suggested-Replies)
+- [Priority Senders](Priority-Senders)
+
+**Calendar**
+- [Calendar & Meetings](Calendar-and-Meetings)
+
+**AI**
+- [Built-in Private AI](Built-in-Private-AI)
+- [Cloud AI Providers](Cloud-AI-Providers)
+- [Fastest Replies](Fastest-Replies)
+- [AI & Privacy](AI-and-Privacy)
+
+**Running Daybook**
+- [System Tray & Notifications](System-Tray-and-Notifications)
+- [Settings Reference](Settings-Reference)
+
+**Project**
+- [Version History](Version-History)
+- [Privacy](https://anubhav9001.github.io/Daybook/privacy.html)
+- [Permissions](https://anubhav9001.github.io/Daybook/scopes.html)
+- [Security](https://github.com/anubhav9001/Daybook/blob/main/SECURITY.md)

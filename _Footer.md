@@ -1,0 +1,1 @@
+Daybook · [Website](https://anubhav9001.github.io/Daybook/) · [Download](https://github.com/anubhav9001/Daybook/releases/latest) · [Issues](https://github.com/anubhav9001/Daybook/issues) · [Discussions](https://github.com/anubhav9001/Daybook/discussions)

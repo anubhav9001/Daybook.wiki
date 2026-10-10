@@ -1,14 +1,41 @@
 # Daybook Wiki
 
-Welcome. Detailed how-tos live here.
+An accessible desktop assistant for Google and Microsoft 365 mail and calendars.
 
-- [Download Daybook](https://github.com/anubhav9001/Daybook/releases/latest)
-- [Documentation site](https://anubhav9001.github.io/Daybook/)
-- [Report a bug](https://github.com/anubhav9001/Daybook/issues/new/choose)
+- **Download:** [latest Windows release](https://github.com/anubhav9001/Daybook/releases/latest)
+- **Website:** <https://anubhav9001.github.io/Daybook/>
+- **Issue tracker:** <https://github.com/anubhav9001/Daybook/issues>
+- **Discussions:** <https://github.com/anubhav9001/Daybook/discussions>
 
-## Pages to write
-- Getting started
-- Keyboard shortcuts
-- Accessibility
-- Private AI setup
-- Troubleshooting
+## Start here
+- [Getting Started](Getting-Started) — install, sign in, see your first morning brief
+- [Keyboard Shortcuts](Keyboard-Shortcuts) — every shortcut Daybook understands
+- [Troubleshooting](Troubleshooting) — common fixes
+
+## Mail
+- [Connect and Switch Accounts](Connect-and-Switch-Accounts)
+- [Inbox, Done, and Snooze](Inbox-Done-and-Snooze)
+- [Waiting on Others](Waiting-on-Others)
+- [Search](Search)
+- [Suggested Replies, Tone, and Saved Replies](Suggested-Replies)
+- [Priority Senders](Priority-Senders)
+
+## Calendar
+- [Calendar and Meeting Suggestions](Calendar-and-Meetings)
+
+## AI
+- [Built-in Private AI](Built-in-Private-AI)
+- [Cloud AI Providers](Cloud-AI-Providers)
+- [Getting the Fastest Replies](Fastest-Replies)
+- [AI and Privacy](AI-and-Privacy)
+
+## Running Daybook
+- [System Tray and Notifications](System-Tray-and-Notifications)
+- [Settings Reference](Settings-Reference)
+
+## Project
+- [Version History](Version-History)
+- [Privacy Policy](https://anubhav9001.github.io/Daybook/privacy.html)
+- [Permissions requested by Daybook](https://anubhav9001.github.io/Daybook/scopes.html)
+- [Security Policy](https://github.com/anubhav9001/Daybook/blob/main/SECURITY.md)
+- [Accessibility Statement](https://anubhav9001.github.io/Daybook/accessibility.html)
