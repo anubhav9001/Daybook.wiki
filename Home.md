@@ -8,6 +8,7 @@ An accessible desktop assistant for Google and Microsoft 365 mail and calendars.
 - **Discussions:** <https://github.com/anubhav9001/Daybook/discussions>
 
 ## What's new
+- **[0.6.3](Whats-New-in-0.6.0#063)** — Minor bug fixes and reliability improvements. Fixes a case where Daybook could appear to not open after an update.
 - **[0.6.2](Whats-New-in-0.6.0#062)** — Minor bug fixes and performance improvements, including a Google Gemini key fix for users affected by 0.6.1.
 - **[0.6.1](Whats-New-in-0.6.0#061--gemini-fixes)** — Google Gemini fix: new-format `AQ.…` keys accepted, truthful error messages, default model corrected to `gemini-3.1-flash-lite`.
 - **[What's New in 0.6.0](Whats-New-in-0.6.0)** — four-way inbox (new **Info** tab), **Move to…** per-sender overrides, meeting notes in replies, opt-in cloud background drafts, keyboard-friendly menus, **Quit Daybook completely** (Ctrl+Q).
