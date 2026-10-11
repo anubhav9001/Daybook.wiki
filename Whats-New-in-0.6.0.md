@@ -1,6 +1,6 @@
 # What's New in 0.6.0
 
-> **0.6.1 is a point release that fixes Google Gemini for anyone whose paid key wasn't working in 0.6.0.** See [0.6.1 — Gemini fixes](#061--gemini-fixes) at the end of this page. All 0.6.0 features below still apply.
+> **0.6.1 and 0.6.2 are point releases fixing Google Gemini.** See [0.6.1 — Gemini fixes](#061--gemini-fixes) and [0.6.2 — Gemini key sent in the URL](#062--gemini-key-sent-in-the-url) at the end of this page. All 0.6.0 features below still apply.
 
 Daybook 0.6.0 reshapes the inbox around four tabs instead of three, lets you teach it about any sender, prepares cloud replies in the background if you ask it to, and makes every menu work from the keyboard. This page groups the changes by what you'll actually touch.
 
@@ -13,6 +13,7 @@ Daybook 0.6.0 reshapes the inbox around four tabs instead of three, lets you tea
 - [Default Gemini model updated](#default-gemini-model-updated)
 - [Upgrading from 0.5.x](#upgrading-from-05x)
 - [0.6.1 — Gemini fixes](#061--gemini-fixes)
+- [0.6.2 — Gemini key sent in the URL](#062--gemini-key-sent-in-the-url)
 
 ---
 
@@ -173,3 +174,25 @@ The 0.6.0 Gemini branch tried to classify failures by scanning the error text fo
 0.6.0 defaulted to `gemini-3.5-flash-lite`, which turned out not to be in Google's current lineup — new installs that didn't pick a specific model got a silent 404 on every call. 0.6.1 defaults to **`gemini-3.1-flash-lite`**, the current Flash-Lite in the Gemini 3 family.
 
 If you already picked a model in Settings → AI provider, nothing changes. To change it, open **Settings → AI provider → Show available models** and pick one your API key can use.
+
+---
+
+## 0.6.2 — Gemini key sent in the URL
+
+Follow-up to 0.6.1 after real-world testing showed that legacy `AIza` keys that were working in other tools (Fido, Google's own SDK) were still being rejected by Daybook with "API key not valid".
+
+### What changed
+
+The Gemini call now sends your API key as `?key=…` in the URL — matching what Google's own GenAI SDK and most third-party tools do — rather than the `x-goog-api-key` HTTP header 0.6.1 used.
+
+For some keys the two **aren't equivalent**: a key accepted via query string can be rejected on the header. This isn't a documented Google behaviour, but it's consistently observed. The query-string path is what the stable SDK uses, so Daybook now matches it.
+
+Applies to both the "Show available models" call and the main reply draft call. Both AIza and AQ. keys continue to work.
+
+### What else changed
+
+The local key-format check that 0.6.1 tightened — `/^(AIza[A-Za-z0-9_-]{10,}|AQ\.[A-Za-z0-9._-]{20,})$/` — is gone. Daybook no longer tries to guess which key shapes Google accepts. Only Vertex OAuth tokens (`ya29.…`) are rejected locally; everything else goes to Google and Google decides. A strict local regex was refusing legitimate keys before any call could happen.
+
+### Upgrading
+
+Install over the top of any 0.6.x. Nothing in your settings changes.
