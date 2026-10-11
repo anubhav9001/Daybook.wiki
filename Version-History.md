@@ -3,9 +3,7 @@
 Full release notes live on the [Releases page](https://github.com/anubhav9001/Daybook/releases). This is a short summary.
 
 ## 0.6.2 (current)
-- **Google Gemini: key sent as `?key=` in the URL** (matching Google's own GenAI SDK). Some AIza keys are accepted via the query string but rejected on the `x-goog-api-key` header — this fixes legacy AIza keys that stopped working for some users in 0.6.1.
-- **Local key check loosened.** Daybook no longer tries to guess which key shapes Google accepts — only Vertex OAuth tokens (`ya29.`) are rejected locally.
-- See [0.6.2 — Gemini key sent in the URL](Whats-New-in-0.6.0#062--gemini-key-sent-in-the-url) for the detail.
+- Minor bug fixes and performance improvements. If you use Google Gemini and had trouble with your key in 0.6.1, this release should fix it.
 
 ## 0.6.1
 - **Google Gemini: new-format keys accepted.** AI Studio keys that start with `AQ.` now work alongside the legacy `AIza` keys. 0.6.0 rejected the new format before even calling Google.
