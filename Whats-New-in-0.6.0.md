@@ -1,6 +1,6 @@
 # What's New in 0.6.0
 
-> **0.6.1, 0.6.2 and 0.6.3 are point releases.** See [0.6.1 — Gemini fixes](#061--gemini-fixes), [0.6.2](#062) and [0.6.3](#063) at the end of this page. All 0.6.0 features below still apply.
+> **0.6.1, 0.6.2, 0.6.3 and 0.6.4 are point releases.** See [0.6.1 — Gemini fixes](#061--gemini-fixes), [0.6.2](#062), [0.6.3](#063) and [0.6.4](#064) at the end of this page. All 0.6.0 features below still apply.
 
 Daybook 0.6.0 reshapes the inbox around four tabs instead of three, lets you teach it about any sender, prepares cloud replies in the background if you ask it to, and makes every menu work from the keyboard. This page groups the changes by what you'll actually touch.
 
@@ -15,6 +15,7 @@ Daybook 0.6.0 reshapes the inbox around four tabs instead of three, lets you tea
 - [0.6.1 — Gemini fixes](#061--gemini-fixes)
 - [0.6.2](#062)
 - [0.6.3](#063)
+- [0.6.4](#064)
 
 ---
 
@@ -191,3 +192,15 @@ Install over the top of any 0.6.x. Nothing in your settings changes.
 Minor bug fixes and reliability improvements. Fixes a case where Daybook could appear to not open after an update (a leftover background process could hold the single-instance lock and silently refuse new launches), and continues improvements to Google Gemini key handling from 0.6.1 and 0.6.2.
 
 Install over the top of any 0.6.x. Nothing in your settings changes.
+
+---
+
+## 0.6.4
+
+Fixes Google sign-in refresh for connected Google accounts.
+
+**You may need to reconnect your Google account once.** If an upgraded Daybook reports that your Google sign-in needs to be refreshed, click **Disconnect** on the Google account in the sidebar and then **Connect an account → Google**. This is a one-time step; refreshes will stay working afterwards. Microsoft accounts are not affected.
+
+Behind the scenes: `googleClientSecret` is now optional in the publisher config — Daybook sends it when bundled, falls back to PKCE otherwise. The dialog message for a stale refresh token now names the reconnect step explicitly instead of showing a generic "could not refresh" toast.
+
+Install over the top of any 0.6.x.

@@ -3,6 +3,7 @@
 [Home](Home)
 
 **What's new**
+- [0.6.4 — Google sign-in fix](Whats-New-in-0.6.0#064)
 - [0.6.3 — minor fixes](Whats-New-in-0.6.0#063)
 - [0.6.2 — minor fixes](Whats-New-in-0.6.0#062)
 - [0.6.1 — Gemini fixes](Whats-New-in-0.6.0#061--gemini-fixes)

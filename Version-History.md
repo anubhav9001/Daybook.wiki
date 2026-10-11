@@ -2,7 +2,11 @@
 
 Full release notes live on the [Releases page](https://github.com/anubhav9001/Daybook/releases). This is a short summary.
 
-## 0.6.3 (current)
+## 0.6.4 (current)
+- Fixes Google sign-in refresh for connected Google accounts. If you had a Google account connected in an older version, you may need to Disconnect and Reconnect that account once after upgrading — the app will tell you if so.
+- See [0.6.4](Whats-New-in-0.6.0#064) for the detail.
+
+## 0.6.3
 - Minor bug fixes and reliability improvements. Fixes a case where Daybook could appear to not open after an update, and continues improvements to Google Gemini key handling from 0.6.1 and 0.6.2.
 
 ## 0.6.2
