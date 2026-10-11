@@ -7,6 +7,9 @@ An accessible desktop assistant for Google and Microsoft 365 mail and calendars.
 - **Issue tracker:** <https://github.com/anubhav9001/Daybook/issues>
 - **Discussions:** <https://github.com/anubhav9001/Daybook/discussions>
 
+## What's new
+- **[What's New in 0.6.0](Whats-New-in-0.6.0)** — four-way inbox (new **Info** tab), **Move to…** per-sender overrides, meeting notes in replies, opt-in cloud background drafts, keyboard-friendly menus, **Quit Daybook completely** (Ctrl+Q).
+
 ## Start here
 - [Getting Started](Getting-Started) — install, sign in, see your first morning brief
 - [Keyboard Shortcuts](Keyboard-Shortcuts) — every shortcut Daybook understands

@@ -2,6 +2,9 @@
 
 [Home](Home)
 
+**What's new**
+- [0.6.0 release notes](Whats-New-in-0.6.0)
+
 **Start here**
 - [Getting Started](Getting-Started)
 - [Keyboard Shortcuts](Keyboard-Shortcuts)

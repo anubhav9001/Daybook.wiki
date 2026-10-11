@@ -6,8 +6,15 @@ Daybook keeps running in the Windows **system tray** after you close the window,
 
 - The window hides.
 - Daybook stays in the tray and refreshes **every five minutes**.
-- To close completely, **right-click the tray icon → Quit Daybook**.
 - To stop the tray behaviour, turn it off in **Settings → Your day**.
+
+## Quit Daybook completely
+
+To exit fully — window **and** tray background process — use any of:
+
+- **File → Quit Daybook completely**
+- Keyboard shortcut **Ctrl + Q** (new in 0.6.0)
+- Right-click the tray icon → **Quit Daybook completely**
 
 ## Notifications
 

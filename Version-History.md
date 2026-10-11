@@ -2,7 +2,17 @@
 
 Full release notes live on the [Releases page](https://github.com/anubhav9001/Daybook/releases). This is a short summary.
 
-## 0.5.2 (current)
+## 0.6.0 (current)
+- **Four-way inbox** — a new **Info** tab for receipts, bills, 2-factor codes, and security alerts; Needs a reply now stays about replies.
+- **Move to…** per-sender override on any message, with review in **Settings → Your per-sender choices**.
+- **Cloud background drafts (opt-in)** with a daily token cap.
+- **Meeting notes feed the reply** — the AI can refer to an upcoming meeting's agenda and location.
+- **Keyboard-friendly Move to… and Snooze menus** (Enter / Arrow / Home / End / Escape); each sender card is a heading for screen-reader jump navigation.
+- **File → Quit Daybook completely** (Ctrl + Q) exits the system-tray background process too.
+- **Default Gemini model** is now `gemini-3.5-flash-lite`; older endpoints have been retired by Google.
+- See [What's New in 0.6.0](Whats-New-in-0.6.0) for the detailed, feature-grouped notes.
+
+## 0.5.2
 - **Choose any cloud AI model.** In **Settings → AI provider**, choose **Show available models** to see every model your API key can use (Gemini, OpenAI, Anthropic, Groq, OpenRouter, Cerebras, SambaNova, Mistral, Hugging Face). Pick a lighter model to use fewer tokens and get faster replies, or type any model name.
 
 ## 0.5.1

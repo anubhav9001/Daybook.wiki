@@ -15,7 +15,16 @@ Daybook can draft a reply for any message. **It never sends mail for you** — t
 
 ## "Reply ready"
 
-With the **built-in private AI** set up, Daybook prepares replies in the background for the newest messages that need one. Messages show **"Reply ready"** when a draft is already prepared, so it appears instantly when you open it.
+Daybook prepares replies in the background for the newest messages that need one, so a draft is often ready the moment you open the message. Messages show **"Reply ready"** when a draft has been prepared.
+
+- With the **built-in private AI**, this is on by default — the model runs on your computer at low priority.
+- With a **cloud AI provider** (new in 0.6.0), background prep is **off by default**. Turn it on in **Settings → Inbox and notifications → Also prepare replies in the background with the selected cloud AI provider**. A daily cap (**Cloud background drafts per day**) keeps token use predictable.
+
+Cached drafts are keyed on provider and model, so switching models invalidates them.
+
+## Meeting notes feed the reply
+
+Added in 0.6.0. When the thread you're drafting a reply to touches on an upcoming meeting, the AI sees that meeting's **agenda** (the organiser's description) and its **location** from your calendar. This lets suggestions refer to what the invite actually said. It works for Google Calendar and Microsoft 365 / Outlook calendars, and is only sent to the AI when you ask for a reply.
 
 ## Watching it being written
 

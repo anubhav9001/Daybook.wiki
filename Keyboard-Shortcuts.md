@@ -8,6 +8,7 @@ Every action in Daybook can be reached from the keyboard. These shortcuts are ve
 |---|---|
 | `Ctrl` + `,` | Open **Settings** |
 | `Ctrl` + `F` | Jump to **Search mail** |
+| `Ctrl` + `Q` | **Quit Daybook completely** (also exits the system-tray background process) — new in 0.6.0 |
 | `F5` | **Refresh** mail and calendar |
 | `F1` | Open **Help topics** |
 | `Escape` | Close the current dialog, menu, or snooze popover |
@@ -20,6 +21,19 @@ Every action in Daybook can be reached from the keyboard. These shortcuts are ve
 | `Shift` + `Tab` | Move to the previous control |
 | `Left` / `Right` arrow | Move between inbox tabs |
 | `Enter` or `Space` | Activate the focused button or link |
+| `H` or `3` (NVDA / JAWS) | Jump between sender headings in a mail list — new in 0.6.0 |
+
+## Inside a Move to… or Snooze menu
+
+Both menus follow the WAI-ARIA menu pattern (0.6.0).
+
+| Shortcut | Action |
+|---|---|
+| `Enter` / `Space` / `ArrowDown` / `ArrowUp` on the trigger | Open the menu; focus the first option |
+| `ArrowDown` / `ArrowUp` inside | Cycle through options |
+| `Home` / `End` | Jump to the first or last option |
+| `Escape` | Close and return focus to the trigger |
+| `Tab` | Exit the menu |
 
 ## Zoom and window
 
