@@ -2,7 +2,13 @@
 
 Full release notes live on the [Releases page](https://github.com/anubhav9001/Daybook/releases). This is a short summary.
 
-## 0.6.0 (current)
+## 0.6.1 (current)
+- **Google Gemini: new-format keys accepted.** AI Studio keys that start with `AQ.` now work alongside the legacy `AIza` keys. 0.6.0 rejected the new format before even calling Google.
+- **Truthful Gemini error messages.** Switches on the real HTTP status and Google's own status code; every message now quotes what Google actually said.
+- **Default Gemini model corrected to `gemini-3.1-flash-lite`.** The 0.6.0 default (`gemini-3.5-flash-lite`) is not on Google's current lineup.
+- See [0.6.1 — Gemini fixes](Whats-New-in-0.6.0#061--gemini-fixes) on the 0.6.0 page for the detail.
+
+## 0.6.0
 - **Four-way inbox** — a new **Info** tab for receipts, bills, 2-factor codes, and security alerts; Needs a reply now stays about replies.
 - **Move to…** per-sender override on any message, with review in **Settings → Your per-sender choices**.
 - **Cloud background drafts (opt-in)** with a daily token cap.

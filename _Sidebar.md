@@ -3,6 +3,7 @@
 [Home](Home)
 
 **What's new**
+- [0.6.1 — Gemini fixes](Whats-New-in-0.6.0#061--gemini-fixes)
 - [0.6.0 release notes](Whats-New-in-0.6.0)
 
 **Start here**

@@ -1,5 +1,7 @@
 # What's New in 0.6.0
 
+> **0.6.1 is a point release that fixes Google Gemini for anyone whose paid key wasn't working in 0.6.0.** See [0.6.1 — Gemini fixes](#061--gemini-fixes) at the end of this page. All 0.6.0 features below still apply.
+
 Daybook 0.6.0 reshapes the inbox around four tabs instead of three, lets you teach it about any sender, prepares cloud replies in the background if you ask it to, and makes every menu work from the keyboard. This page groups the changes by what you'll actually touch.
 
 - [Four-way inbox: a new **Info** tab](#four-way-inbox-a-new-info-tab)
@@ -10,6 +12,7 @@ Daybook 0.6.0 reshapes the inbox around four tabs instead of three, lets you tea
 - [**Quit Daybook completely** (Ctrl+Q)](#quit-daybook-completely-ctrlq)
 - [Default Gemini model updated](#default-gemini-model-updated)
 - [Upgrading from 0.5.x](#upgrading-from-05x)
+- [0.6.1 — Gemini fixes](#061--gemini-fixes)
 
 ---
 
@@ -136,7 +139,37 @@ If a request starts failing with "model not found", open **Settings → AI provi
 
 ## Upgrading from 0.5.x
 
-- Download the Windows installer for 0.6.0 from the [Releases page](https://github.com/anubhav9001/Daybook/releases/latest) and run it. Your accounts, settings, saved replies, Done/Snooze state, and the built-in AI model all carry over.
-- The first time you open 0.6.0, the inbox will re-sort as the AI's cached verdicts reconcile against the new rules. Messages Daybook thinks are transactional will move from Reply to Info without any action from you.
+- Download the Windows installer for the latest version from the [Releases page](https://github.com/anubhav9001/Daybook/releases/latest) and run it. Your accounts, settings, saved replies, Done/Snooze state, and the built-in AI model all carry over.
+- The first time you open 0.6.x, the inbox will re-sort as the AI's cached verdicts reconcile against the new rules. Messages Daybook thinks are transactional will move from Reply to Info without any action from you.
 - If a specific sender is still in the wrong tab after a refresh, open **Move to…** on one of their messages. The choice persists.
 - Older **Ignored senders** entries (from 0.5.x) are migrated to **Your per-sender choices** as **Other mail** on first run.
+
+---
+
+## 0.6.1 — Gemini fixes
+
+A point release on top of 0.6.0 to fix Google Gemini for paid-key users whose requests started failing with a misleading "key not valid" message.
+
+### New-format AI Studio keys accepted
+
+Google has rolled out AI Studio keys that start with `AQ.` (previously keys all started with `AIza`). 0.6.0 only recognised the `AIza` prefix, so a valid new-format key was refused by Daybook's local validator **before any request went out** — users saw "This does not look like a Google AI Studio API key". 0.6.1 accepts both:
+
+- Legacy keys: `AIza…`
+- Current keys from <https://aistudio.google.com/apikey>: `AQ.…`
+- Vertex AI OAuth tokens (`ya29.…`) are still rejected with their own hint — Vertex is a different endpoint Daybook does not call.
+
+### Truthful Gemini error messages
+
+The 0.6.0 Gemini branch tried to classify failures by scanning the error text for substrings like `403` or `not found`. Google's responses sometimes include help URLs that match those substrings, so the wrong message was shown — most notably, legitimate model-not-found or quota errors came through as "the key is rejected".
+
+0.6.1 switches on the real values:
+
+- The underlying `postJson` helper now attaches the HTTP status and Google's own `error.status` (e.g. `PERMISSION_DENIED`, `UNAUTHENTICATED`, `INVALID_ARGUMENT`, `NOT_FOUND`, `RESOURCE_EXHAUSTED`) to the thrown error.
+- The Gemini branch reads those values rather than parsing the message text.
+- Every message Daybook shows now also appends **`Google said: …`** with Google's own text, so the real cause is never hidden behind our best guess.
+
+### Default Gemini model corrected
+
+0.6.0 defaulted to `gemini-3.5-flash-lite`, which turned out not to be in Google's current lineup — new installs that didn't pick a specific model got a silent 404 on every call. 0.6.1 defaults to **`gemini-3.1-flash-lite`**, the current Flash-Lite in the Gemini 3 family.
+
+If you already picked a model in Settings → AI provider, nothing changes. To change it, open **Settings → AI provider → Show available models** and pick one your API key can use.
