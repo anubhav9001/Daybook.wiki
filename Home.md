@@ -8,6 +8,7 @@ An accessible desktop assistant for Google and Microsoft 365 mail and calendars.
 - **Discussions:** <https://github.com/anubhav9001/Daybook/discussions>
 
 ## What's new
+- **[0.6.5](Whats-New-in-0.6.0#065)** — Restores the built-in private AI engine that was missing from 0.6.1–0.6.4.
 - **[0.6.4](Whats-New-in-0.6.0#064)** — Fixes Google sign-in refresh for connected Google accounts.
 - **[0.6.3](Whats-New-in-0.6.0#063)** — Minor bug fixes and reliability improvements. Fixes a case where Daybook could appear to not open after an update.
 - **[0.6.2](Whats-New-in-0.6.0#062)** — Minor bug fixes and performance improvements, including a Google Gemini key fix for users affected by 0.6.1.

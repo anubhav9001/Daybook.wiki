@@ -1,6 +1,6 @@
 # What's New in 0.6.0
 
-> **0.6.1, 0.6.2, 0.6.3 and 0.6.4 are point releases.** See [0.6.1 — Gemini fixes](#061--gemini-fixes), [0.6.2](#062), [0.6.3](#063) and [0.6.4](#064) at the end of this page. All 0.6.0 features below still apply.
+> **0.6.1, 0.6.2, 0.6.3, 0.6.4 and 0.6.5 are point releases.** See [0.6.1](#061--gemini-fixes), [0.6.2](#062), [0.6.3](#063), [0.6.4](#064) and [0.6.5](#065) at the end of this page. All 0.6.0 features below still apply.
 
 Daybook 0.6.0 reshapes the inbox around four tabs instead of three, lets you teach it about any sender, prepares cloud replies in the background if you ask it to, and makes every menu work from the keyboard. This page groups the changes by what you'll actually touch.
 
@@ -16,6 +16,7 @@ Daybook 0.6.0 reshapes the inbox around four tabs instead of three, lets you tea
 - [0.6.2](#062)
 - [0.6.3](#063)
 - [0.6.4](#064)
+- [0.6.5](#065)
 
 ---
 
@@ -202,5 +203,19 @@ Fixes Google sign-in refresh for connected Google accounts.
 **You may need to reconnect your Google account once.** If an upgraded Daybook reports that your Google sign-in needs to be refreshed, click **Disconnect** on the Google account in the sidebar and then **Connect an account → Google**. This is a one-time step; refreshes will stay working afterwards. Microsoft accounts are not affected.
 
 Behind the scenes: `googleClientSecret` is now optional in the publisher config — Daybook sends it when bundled, falls back to PKCE otherwise. The dialog message for a stale refresh token now names the reconnect step explicitly instead of showing a generic "could not refresh" toast.
+
+Install over the top of any 0.6.x.
+
+---
+
+## 0.6.5
+
+Restores the built-in private AI engine.
+
+0.6.1 to 0.6.4 shipped without the on-device llama.cpp engine by accident — the `vendor/` directory holding the binary was absent from the build host for those point releases, so the installer silently excluded it and anyone selecting **Built-in private AI** in Settings → AI provider saw "This Daybook build does not include the built-in AI engine."
+
+0.6.5 bundles the engine again (installer grows by ~90 MB — the engine binaries). The `dist` script now runs `fetch-llama` automatically before packaging, so this specific regression cannot recur.
+
+If you had already picked **Built-in private AI** in Settings, open **Settings → AI provider** and select it again after upgrading. Suggest reply then runs entirely on this computer.
 
 Install over the top of any 0.6.x.

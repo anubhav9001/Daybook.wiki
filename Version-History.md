@@ -2,7 +2,11 @@
 
 Full release notes live on the [Releases page](https://github.com/anubhav9001/Daybook/releases). This is a short summary.
 
-## 0.6.4 (current)
+## 0.6.5 (current)
+- Restores the built-in private AI engine that was accidentally missing from 0.6.1 to 0.6.4.
+- See [0.6.5](Whats-New-in-0.6.0#065) for the detail.
+
+## 0.6.4
 - Fixes Google sign-in refresh for connected Google accounts. If you had a Google account connected in an older version, you may need to Disconnect and Reconnect that account once after upgrading — the app will tell you if so.
 - See [0.6.4](Whats-New-in-0.6.0#064) for the detail.
 
