@@ -8,6 +8,7 @@ An accessible desktop assistant for Google and Microsoft 365 mail and calendars.
 - **Discussions:** <https://github.com/anubhav9001/Daybook/discussions>
 
 ## What's new
+- **[0.6.6](Whats-New-in-0.6.0#066)** — Recovery for Windows credential-store issues, up to 100 messages per account, mailing-list mail from humans goes to the AI, content reflows at 400% zoom (WCAG 1.4.10), larger baseline text (WCAG 1.4.4).
 - **[0.6.5](Whats-New-in-0.6.0#065)** — Restores the built-in private AI engine that was missing from 0.6.1–0.6.4.
 - **[0.6.4](Whats-New-in-0.6.0#064)** — Fixes Google sign-in refresh for connected Google accounts.
 - **[0.6.3](Whats-New-in-0.6.0#063)** — Minor bug fixes and reliability improvements. Fixes a case where Daybook could appear to not open after an update.

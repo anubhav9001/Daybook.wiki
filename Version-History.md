@@ -2,7 +2,15 @@
 
 Full release notes live on the [Releases page](https://github.com/anubhav9001/Daybook/releases). This is a short summary.
 
-## 0.6.5 (current)
+## 0.6.6 (current)
+- Graceful recovery for Windows credential-store issues (one dialog instead of cryptic toasts).
+- Finds up to 100 recent messages per account instead of 20.
+- Mailing-list mail from human senders now goes to the AI for content-based classification.
+- Content reflows at 400% zoom and narrow widths (WCAG 1.4.10).
+- Larger baseline text everywhere (WCAG 1.4.4).
+- See [0.6.6](Whats-New-in-0.6.0#066) for the detail.
+
+## 0.6.5
 - Restores the built-in private AI engine that was accidentally missing from 0.6.1 to 0.6.4.
 - See [0.6.5](Whats-New-in-0.6.0#065) for the detail.
 

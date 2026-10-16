@@ -3,6 +3,7 @@
 [Home](Home)
 
 **What's new**
+- [0.6.6 — recovery + a11y](Whats-New-in-0.6.0#066)
 - [0.6.5 — built-in AI restored](Whats-New-in-0.6.0#065)
 - [0.6.4 — Google sign-in fix](Whats-New-in-0.6.0#064)
 - [0.6.3 — minor fixes](Whats-New-in-0.6.0#063)

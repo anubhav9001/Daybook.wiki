@@ -1,6 +1,6 @@
 # What's New in 0.6.0
 
-> **0.6.1, 0.6.2, 0.6.3, 0.6.4 and 0.6.5 are point releases.** See [0.6.1](#061--gemini-fixes), [0.6.2](#062), [0.6.3](#063), [0.6.4](#064) and [0.6.5](#065) at the end of this page. All 0.6.0 features below still apply.
+> **0.6.1, 0.6.2, 0.6.3, 0.6.4, 0.6.5 and 0.6.6 are point releases.** See [0.6.1](#061--gemini-fixes), [0.6.2](#062), [0.6.3](#063), [0.6.4](#064), [0.6.5](#065) and [0.6.6](#066) at the end of this page. All 0.6.0 features below still apply.
 
 Daybook 0.6.0 reshapes the inbox around four tabs instead of three, lets you teach it about any sender, prepares cloud replies in the background if you ask it to, and makes every menu work from the keyboard. This page groups the changes by what you'll actually touch.
 
@@ -217,5 +217,50 @@ Restores the built-in private AI engine.
 0.6.5 bundles the engine again (installer grows by ~90 MB — the engine binaries). The `dist` script now runs `fetch-llama` automatically before packaging, so this specific regression cannot recur.
 
 If you had already picked **Built-in private AI** in Settings, open **Settings → AI provider** and select it again after upgrading. Suggest reply then runs entirely on this computer.
+
+Install over the top of any 0.6.x.
+
+---
+
+## 0.6.6
+
+Five fixes in one point release — the ones that bit real users on 0.6.5.
+
+### Recovery for Windows credential-store issues
+
+If Daybook can't decrypt one of its saved `.enc` files (which can happen after a Windows profile change or a credential-store rotation), startup now walks every encrypted file once, buckets them into readable/unreadable, and shows **one plain-language dialog** instead of letting cryptic toast errors leak into normal flows:
+
+> *N saved Daybook file(s) could not be decrypted. This can happen after a Windows user-profile change or a change to the operating-system credential store. Daybook can reset the affected files so it can keep running. Here is what each reset means: [...]*
+
+Each unreadable file is renamed to `<name>.bak-<timestamp>` (not deleted) so support can recover state if needed. The dialog explicitly calls out `accounts.enc` so the user knows they'll need to reconnect their mail accounts.
+
+### Finds up to 100 recent messages per account
+
+Daybook used to pull only 20 Gmail / 25 Microsoft messages per dashboard load from the last 14 days. Any user on an active mailing list silently lost older messages before any tab classification happened. Both limits are now **100**.
+
+### AI classifies mailing-list messages from colleagues
+
+Previous builds short-circuited any message with a `List-Id` / `List-Unsubscribe` / `Precedence` header straight to Info or Other without an AI call. That hid Google Groups mail where a human colleague was waiting for your answer. The rule now fires only when the sender address also matches the automated-sender pattern (`no-reply@`, `security@`, `billing@`, `newsletter@`, etc.). Group mail from a real human reaches the AI and gets classified by content.
+
+Automated newsletters, no-reply addresses, security alerts, and billing mail still skip the AI call (fast path).
+
+### WCAG 1.4.10 Reflow — honest 400% zoom
+
+The accessibility statement claimed reflow at 400%; the layout didn't actually support it. `BrowserWindow` enforced a 950 px minimum width, the inbox tab row used `flex-wrap: nowrap` with `overflow: hidden`, and the dashboard didn't collapse until ~1050 px wide. At 400% zoom in a 1280-wide window the effective viewport is ~320 px — content got clipped.
+
+- Window minimum is now 320 × 480.
+- Mail tabs wrap at narrow widths (two rows of two instead of clipping).
+- A new sub-600 px breakpoint collapses the sidebar to an icon rail, drops page padding, and lets single-line truncations wrap.
+
+### WCAG 1.4.4 Resize Text — larger baseline
+
+Previous CSS had many 9–11 px declarations across metadata, hints, badges, and controls — hard to read at default zoom and not actually AA conformant. New baseline:
+
+- Body copy: **13 px** (from 10 px)
+- Metadata / timestamps: **12 px** (from 9 px)
+- Badges: **13 px** (from 9 px)
+- All interactive controls: **13 px**
+
+Inbox cards grow ~15% taller. Users wanting more density can zoom out with Ctrl + −; that's what WCAG scales for.
 
 Install over the top of any 0.6.x.
