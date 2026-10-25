@@ -39,6 +39,6 @@
 
 **Project**
 - [Version History](Version-History)
-- [Privacy](https://anubhav9001.github.io/Daybook/privacy.html)
-- [Permissions](https://anubhav9001.github.io/Daybook/scopes.html)
+- [Privacy](https://daybook.saksham.org/privacy.html)
+- [Permissions](https://daybook.saksham.org/scopes.html)
 - [Security](https://github.com/anubhav9001/Daybook/blob/main/SECURITY.md)

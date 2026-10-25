@@ -3,7 +3,7 @@
 An accessible desktop assistant for Google and Microsoft 365 mail and calendars.
 
 - **Download:** [latest Windows release](https://github.com/anubhav9001/Daybook/releases/latest)
-- **Website:** <https://anubhav9001.github.io/Daybook/>
+- **Website:** <https://daybook.saksham.org/>
 - **Issue tracker:** <https://github.com/anubhav9001/Daybook/issues>
 - **Discussions:** <https://github.com/anubhav9001/Daybook/discussions>
 
@@ -44,7 +44,7 @@ An accessible desktop assistant for Google and Microsoft 365 mail and calendars.
 
 ## Project
 - [Version History](Version-History)
-- [Privacy Policy](https://anubhav9001.github.io/Daybook/privacy.html)
-- [Permissions requested by Daybook](https://anubhav9001.github.io/Daybook/scopes.html)
+- [Privacy Policy](https://daybook.saksham.org/privacy.html)
+- [Permissions requested by Daybook](https://daybook.saksham.org/scopes.html)
 - [Security Policy](https://github.com/anubhav9001/Daybook/blob/main/SECURITY.md)
-- [Accessibility Statement](https://anubhav9001.github.io/Daybook/accessibility.html)
+- [Accessibility Statement](https://daybook.saksham.org/accessibility.html)

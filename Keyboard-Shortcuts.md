@@ -46,7 +46,7 @@ Both menus follow the WAI-ARIA menu pattern (0.6.0).
 
 ## Documentation site shortcuts
 
-These apply to <https://anubhav9001.github.io/Daybook/>:
+These apply to <https://daybook.saksham.org/>:
 
 | Shortcut | Action |
 |---|---|

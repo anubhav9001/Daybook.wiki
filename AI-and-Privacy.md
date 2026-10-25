@@ -45,4 +45,4 @@ Daybook treats AI as a feature you opt into per-provider. This page describes ex
 
 Each cloud provider has its own consent recorded in Settings. Turning a provider off purges its key from the local secure store on confirmation.
 
-Full policy: [Privacy Policy](https://anubhav9001.github.io/Daybook/privacy.html).
+Full policy: [Privacy Policy](https://daybook.saksham.org/privacy.html).

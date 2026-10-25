@@ -5,7 +5,7 @@ Install Daybook, connect a mail account, and get your first morning brief in und
 ## 1. Install
 
 1. Download the latest Windows installer from the [Releases page](https://github.com/anubhav9001/Daybook/releases/latest). The asset is named `Daybook-Setup-<version>.exe`.
-2. (Optional) [Verify the download](https://anubhav9001.github.io/Daybook/install.html#verifying-the-download) against the published SHA-256.
+2. (Optional) [Verify the download](https://daybook.saksham.org/install.html#verifying-the-download) against the published SHA-256.
 3. Run the installer and follow the prompts.
 4. Launch **Daybook** from the Start menu.
 

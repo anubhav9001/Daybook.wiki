@@ -9,7 +9,7 @@ Daybook works with Google (Gmail / Google Calendar) and Microsoft 365 (Outlook /
 3. Sign in on the provider's own sign-in page. Daybook never sees your password.
 4. Review the permissions and accept.
 
-The permissions requested are listed in full at [Permissions](https://anubhav9001.github.io/Daybook/scopes.html). In short: read and write mail, read and write calendar, read contacts (for autocomplete), and basic profile. Nothing broader.
+The permissions requested are listed in full at [Permissions](https://daybook.saksham.org/scopes.html). In short: read and write mail, read and write calendar, read contacts (for autocomplete), and basic profile. Nothing broader.
 
 ## Switch
 
